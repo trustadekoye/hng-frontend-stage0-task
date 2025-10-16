@@ -62,33 +62,24 @@ const profileData = {
   bio: "Your bio here...",
   avatar: {
     src: "images/your-image.jpg",
-    alt: "Description of your image"
+    alt: "Description of your image",
   },
   socialLinks: [
     {
       network: "twitter",
       url: "https://twitter.com/yourusername",
       icon: "🐦", // or SVG code
-      label: "Twitter"
-    }
+      label: "Twitter",
+    },
     // Add more links...
   ],
-  hobbies: [
-    "Your hobby 1",
-    "Your hobby 2"
-  ],
-  dislikes: [
-    "Your dislike 1",
-    "Your dislike 2"
-  ]
+  hobbies: ["Your hobby 1", "Your hobby 2"],
+  dislikes: ["Your dislike 1", "Your dislike 2"],
 };
-
-Add More Social Links
-Just add a new object to the socialLinks array in data.js - the JavaScript will automatically render it!
 ```
+
+### Add More Social Links
+
+Just add a new object to the socialLinks array in data.js - the JavaScript will automatically render it!
 
 **Built with ❤️ for HNG Internship by Trust Adekoye**
-
-```
-
-```
