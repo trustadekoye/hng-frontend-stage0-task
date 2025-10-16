@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card - Trust Adekoye</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <article class="profile-card" data-testid="test-profile-card">
+        <div class="card-content">
+            <!-- Avatar Section -->
+            <section class="avatar-section">
+                <figure class="avatar-figure">
+                    <img src="" alt="" class="avatar-img" data-testid="test-user-avatar" id="avatarImage">
+                </figure>
+            </section>
+
+            <!-- Header Section -->
+            <header class="card-header">
+                <h2 class="user-name" data-testid="test-user-name" id="userName"></h2>
+                <time class="user-time" data-testid="test-user-time" id="currentTime"></time>
+                <div class="readable-time" id="readableTime"></div>
+            </header>
+
+            <!-- Bio Section -->
+            <section class="bio-section">
+                <p class="user-bio" data-testid="test-user-bio" id="userBio"></p>
+            </section>
+
+            <!-- Social Links Section -->
+            <nav class="social-section" aria-label="Social media links">
+                <ul class="social-links" data-testid="test-user-social-links" id="socialLinks">
+                </ul>
+            </nav>
+
+            <!-- Lists Container -->
+            <div class="lists-container">
+                <!-- Hobbies Section -->
+                <section class="list-section">
+                    <h3><span aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </span> Hobbies</h3>
+                    <ul data-testid="test-user-hobbies" id="hobbiesList">
+                    </ul>
+                </section>
+
+                <!-- Dislikes Section -->
+                <section class="list-section dislikes">
+                    <h3><span aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-thumbs-down"><polyline points="10 15 15 20 20 15"></polyline><line x1="15" y1="20" x2="20" y2="20"></line><line x1="8" y1="15" x2="13" y2="15"></line><line x1="9" y1="15" x2="12" y2="15"></line></svg>
+                    </span> Dislikes</h3>
+                    <ul data-testid="test-user-dislikes" id="dislikesList">
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </article>
+
+    <!-- Scripts -->
+     <!-- Data.js is a file that contains the data for the profile card, which is mapped to the HTML elements using the data-testid attribute -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
