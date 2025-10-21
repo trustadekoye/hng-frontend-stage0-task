@@ -8,10 +8,75 @@ body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     background: linear-gradient(135deg, #13151e 0%, #223554 100%);
     min-height: 100vh;
+    padding-top: 80px;
+}
+
+/* Nav Section */
+.main-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #2d3748;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.nav-brand:hover {
+    color: #667eea;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: #4a5568;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+}
+
+.nav-link:focus {
+    outline: 3px solid #ffd700;
+    outline-offset: 4px;
+}
+
+/* Profile card section */
+body>main {
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 20px;
+    min-height: calc(100vh - 80px);
 }
 
 .profile-card {
@@ -167,6 +232,221 @@ body {
     border-left-color: #f56565;
 }
 
+/* Contact & About Pages */
+.page-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.form-container,
+.about-container {
+    background: white;
+    border-radius: 16px;
+    padding: 3rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.form-container h1,
+.about-container h1 {
+    font-size: 2.5rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+
+.form-description,
+.page-subtitle {
+    color: #718096;
+    font-size: 1.125rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+
+.required {
+    color: #f56565;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group input.error,
+.form-group textarea.error {
+    border-color: #f56565;
+}
+
+.form-group input.error:focus,
+.form-group textarea.error:focus {
+    box-shadow: 0 0 0 3px rgba(245, 101, 101, 0.1);
+}
+
+.error-message {
+    display: block;
+    color: #f56565;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+    min-height: 1.25rem;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+    background: #5568d3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.submit-btn:focus {
+    outline: 3px solid #ffd700;
+    outline-offset: 2px;
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+/* Success Message */
+.success-message {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    background: #c6f6d5;
+    border: 2px solid #48bb78;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    color: #22543d;
+}
+
+.success-message svg {
+    flex-shrink: 0;
+    color: #48bb78;
+}
+
+.success-message.hidden {
+    display: none;
+}
+
+.success-message strong {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 1.125rem;
+}
+
+.success-message p {
+    margin: 0;
+    font-size: 0.875rem;
+}
+
+/* About Page Styles */
+.about-section {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.about-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.about-section h3 {
+    font-size: 1.5rem;
+    color: #2d3748;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.about-section h3 svg {
+    color: #667eea;
+    flex-shrink: 0;
+}
+
+.about-section p {
+    color: #4a5568;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+.about-section p:last-child {
+    margin-bottom: 0;
+}
+
+.about-section ul {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+}
+
+.about-section li {
+    color: #4a5568;
+    line-height: 1.8;
+    margin-bottom: 0.75rem;
+}
+
+.about-section li strong {
+    color: #2d3748;
+}
+
+/* Future Note Blockquote */
+.future-note blockquote {
+    background: #f7fafc;
+    border-left: 4px solid #667eea;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.future-note blockquote p {
+    margin-bottom: 1rem;
+}
+
+.future-note blockquote footer {
+    font-style: italic;
+    color: #667eea;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
 /* Responsive design */
 @media (min-width: 768px) {
     .card-content {
@@ -211,6 +491,20 @@ body {
 }
 
 @media (max-width: 767px) {
+    body {
+        padding-top: 70px;
+    }
+
+    .nav-container {
+        padding: 1rem;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
     .card-content {
         padding: 1.5rem;
         gap: 1.5rem;
@@ -223,5 +517,35 @@ body {
     .avatar-img {
         width: 120px;
         height: 120px;
+    }
+
+    .form-container,
+    .about-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .form-container h1,
+    .about-container h1 {
+        font-size: 2rem;
+    }
+
+    .about-section h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .page-container {
+        padding: 1rem;
+    }
+
+    .form-container,
+    .about-container {
+        padding: 1.5rem 1rem;
     }
 }

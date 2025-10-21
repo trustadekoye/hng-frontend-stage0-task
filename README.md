@@ -1,17 +1,20 @@
-# hng-frontend-stage0-task
+# hng-frontend-task
 
-# Profile Card Component
+# Portfolio Project
 
-A semantic, accessible, and responsive profile card built with vanilla HTML, CSS, and JavaScript. This project demonstrates modern frontend best practices including semantic HTML5, accessibility features, and responsive design.
+A semantic, accessible, and responsive multi-page portfolio website built with vanilla HTML, CSS, and JavaScript. This project demonstrates modern frontend best practices including semantic HTML5, accessibility features, form validation, and responsive design.
 
 ## 📁 Project Structure
 
 ```
 hng-task-1-frontend/
-├── index.html          # Main HTML structure
-├── styles.css          # All styling and responsive design
+├── index.html          # Profile card page
+├── aboutme.html        # About Me page
+├── contactus.html      # Contact Us page
+├── styles.css          # All styling for pages and responsive design
 ├── data.js             # Profile data
 ├── script.js           # JavaScript logic and DOM manipulation
+├── contactpage.js      # Contact form logic
 ├── images/             # Local image assets
 │   └── trust-img.jpg      # Profile picture
 └── README.md           # This file
